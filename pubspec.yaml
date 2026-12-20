@@ -1,0 +1,14 @@
+name: spindle_click_wheel_prototype
+description: PROTOTYPE (throwaway) for Wayfinder #8 - Flutter ClickWheel feel vs Swift ClickWheel.swift.
+publish_to: none
+version: 0.0.1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
